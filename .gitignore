@@ -1,0 +1,21 @@
+# Dependency folders
+node_modules/
+
+# Environment files (contains secrets)
+.env
+
+# Build output (if your project generates a build or dist folder, example:)
+dist/
+build/
+
+# Logs
+*.log
+
+# Databases (if these are development/test databases and not meant for sharing)
+*.db
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
